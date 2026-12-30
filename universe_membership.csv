@@ -269,7 +269,7 @@ microcap250,,IIFLSEC,,2021-05-10,2023-04-28,True,False
 microcap250,,IMAGICAA,,2021-05-10,2026-05-12,True,False
 microcap250,INE919H01018,IMFA,Indian Metals & Ferro Alloys Ltd.,2021-05-10,,True,True
 microcap250,INE065X01017,INDGN,Indegene Ltd.,2026-09-29,,False,True
-microcap250,INE560A01023,INDIAGLYCO,India Glycols Ltd.,2021-05-10,,True,True
+microcap250,,INDIAGLYCO,,2021-05-10,2026-12-30,True,False
 microcap250,,INDIANHUME,,2021-05-10,2022-04-07,True,False
 microcap250,,INDIASHLTR,,2024-04-26,2026-09-29,False,False
 microcap250,INE09VQ01012,INDIGOPNTS,Indigo Paints Ltd.,2021-05-10,,True,True
@@ -373,6 +373,7 @@ microcap250,INE804L01022,MEDPLUS,Medplus Health Services Ltd.,2021-05-10,,True,T
 microcap250,INE112L01020,METROPOLIS,Metropolis Healthcare Ltd.,2026-05-12,,False,True
 microcap250,,MFL,,2022-04-07,2023-04-28,False,False
 microcap250,INE099Z01011,MIDHANI,Mishra Dhatu Nigam Ltd.,2022-04-07,,False,True
+microcap250,INE00IT01020,MILKYMIST,Milky Mist Dairy Food Ltd.,2026-12-30,,False,True
 microcap250,,MIRZAINT,,2021-05-10,2021-10-29,True,False
 microcap250,,MMFL,,2021-05-10,2021-10-29,True,False
 microcap250,INE490G01020,MOIL,MOIL Ltd.,2023-04-28,,False,True
@@ -914,6 +915,7 @@ midsmallcap400,,DHANI,,2017-10-30,2023-04-28,False,False
 midsmallcap400,,DHANUKA,,2016-04-01,2018-06-29,True,False
 midsmallcap400,,DHANUKA,,2020-09-14,2025-04-11,False,False
 midsmallcap400,,DHFL,,2016-04-01,2020-09-14,True,False
+midsmallcap400,INE01NH01023,DHOOTTRANS,Dhoot Transmission Ltd.,2026-12-30,,False,True
 midsmallcap400,,DISHMAN,,2016-04-01,2017-03-31,True,False
 midsmallcap400,,DISHTV,,2016-04-01,2025-04-11,True,False
 midsmallcap400,,DIVISLAB,,2017-10-30,2019-04-15,False,False
@@ -1036,7 +1038,7 @@ midsmallcap400,INE756I01012,HDBFS,HDB Financial Services Ltd.,2026-05-12,,False,
 midsmallcap400,,HDFCAMC,,2016-04-01,2026-05-12,True,False
 midsmallcap400,,HDIL,,2016-04-01,2018-12-28,True,False
 midsmallcap400,,HEG,,2018-06-29,2026-09-22,False,False
-midsmallcap400,INE545A01024,HEGAM,HEG Advanced Materials Ltd.,2026-09-22,,False,True
+midsmallcap400,,HEGAM,,2026-09-22,2026-12-30,False,False
 midsmallcap400,,HEGRAPHITE,,2026-11-26,2026-12-04,False,False
 midsmallcap400,,HEIDELBERG,,2016-04-01,2022-04-07,True,False
 midsmallcap400,,HEMIPROP,,2021-04-29,2022-12-30,False,False
